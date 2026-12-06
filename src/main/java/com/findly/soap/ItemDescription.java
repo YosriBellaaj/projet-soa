@@ -1,0 +1,1 @@
+package com.findly.soap; import jakarta.xml.bind.annotation.*; @XmlRootElement @XmlAccessorType(XmlAccessType.FIELD) public class ItemDescription { public String name,description,category,brand,color,location,date,type; public ItemDescription(){} }

@@ -1,0 +1,1 @@
+package com.findly.rest; import com.findly.exception.ApiException; import jakarta.ws.rs.core.*; import jakarta.ws.rs.ext.*; import java.util.*; @Provider public class ApiExceptionMapper implements ExceptionMapper<ApiException>{public Response toResponse(ApiException e){return Response.status(e.status).entity(Map.of("error",e.getMessage(),"status",e.status)).build();}}

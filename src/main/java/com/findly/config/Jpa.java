@@ -1,0 +1,1 @@
+package com.findly.config; import jakarta.persistence.*; public final class Jpa { private static final EntityManagerFactory F=Persistence.createEntityManagerFactory("findlyPU"); private Jpa(){} public static EntityManager em(){return F.createEntityManager();} }

@@ -1,0 +1,3 @@
+package com.findly.model;
+import jakarta.persistence.*; import java.time.*;
+@Entity @Table(name="matches",uniqueConstraints=@UniqueConstraint(columnNames={"lost_item_id","found_item_id"})) public class Match { @Id @GeneratedValue(strategy=GenerationType.IDENTITY) public Long id; @ManyToOne(optional=false) @JoinColumn(name="lost_item_id") public Item lostItem; @ManyToOne(optional=false) @JoinColumn(name="found_item_id") public Item foundItem; public int score; @Column(length=2000) public String matchingReasons; public String status="SUGGESTED"; public LocalDateTime createdAt=LocalDateTime.now(); public Match(){} }
